@@ -18,4 +18,4 @@ jobs:
     - name: Push to Docker Hub
       run: |
         echo "${{ secrets.DOCKER_PASS }}" | docker login -u "${{ secrets.DOCKER_USER }}" --password-stdin
-        docker push yourdockerhub/devops-app:v1
+        docker push lekhraj77/devops-app:v1
